@@ -1,0 +1,63 @@
+{
+  "name": "csharp-property-generator",
+  "displayName": "C# Property Generator",
+  "description": "Extension provides more options for generating c# properties.",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.125.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "csharp-property-generator.generateGetProperty",
+        "title": "Generate Get Property",
+        "category": "C# Property Generator",
+        "enablement": "editorLangId == csharp"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "csharp-property-generator.generateGetProperty",
+          "when": "editorLangId == csharp",
+          "group": "1_modification@10"
+        }
+      ]
+    },
+    "keybindings": [
+      {
+        "command": "csharp-property-generator.generateGetProperty",
+        "key": "ctrl+alt+g",
+        "mac": "cmd+alt+g",
+        "when": "editorTextFocus && editorLangId == csharp"
+      }
+    ]
+  },
+  "activationEvents": [
+    "onLanguage:csharp"
+  ],
+  "scripts": {
+    "lint": "eslint .",
+    "pretest": "npm run lint",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.10",
+    "@types/node": "24.x",
+    "@types/vscode": "^1.125.0",
+    "@vscode/test-cli": "^0.0.15",
+    "@vscode/test-electron": "^3.0.0",
+    "eslint": "^10.5.0"
+  },
+  "overrides": {
+    "diff": "^8.0.4",
+    "serialize-javascript": "^7.0.6"
+  },
+  "dependencies": {
+    "globals": "^17.7.0"
+  }
+}
