@@ -28,25 +28,15 @@ The extension supports `private` and `protected` fields, the `readonly`
 modifier, nullable types, arrays, generic types, and a single attribute before
 the field declaration.
 
-## Running the Extension During Development
-
-1. Open this directory in VS Code.
-2. Press `F5` and select **Run Extension**.
-3. In the new **Extension Development Host** window, open a C# project and use
-   the extension as described above.
-
-After making changes, press `Ctrl+R` in the Extension Development Host window
-to reload the extension.
-
 ## Installing the Extension Locally
 
-Create a VSIX package from the project root:
+Get VSIX package from release or create it from the project root:
 
 ```powershell
 npx @vscode/vsce package
 ```
 
-Install the generated package:
+Install the package:
 
 ```powershell
 code --install-extension .\csharp-property-generator-0.0.1.vsix
