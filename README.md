@@ -4,8 +4,11 @@ This extension generates a public read-only property from a `private` or
 `protected` C# field.
 
 ```csharp
-private readonly SceneReference _sceneReference;
-public SceneReference SceneReference => _sceneReference;
+// From
+private MyClass myClass;
+
+// Generates
+public MyClass MyClass => myClass;
 ```
 
 ## Usage
