@@ -30,7 +30,7 @@ the field declaration.
 
 ## Installing the Extension Locally
 
-Get VSIX package from release or create it from the project root:
+Get VSIX package from releases or create it from the project root:
 
 ```powershell
 npx @vscode/vsce package
